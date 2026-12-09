@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T03:00:57.701708+00:00",
+    "generated_at": "2026-12-09T00:08:25.667648+00:00",
     "mode": "cycle",
     "symbol": "BTC/USDT",
-    "git_sha": "05dd6e2",
+    "git_sha": "44888f4",
     "schema": "agentra.dashboard.v1"
   },
   "data": {
@@ -12,8 +12,8 @@
     "debate_confidence": 1.0,
     "sentiment": {
       "signal": "STRONG_BUY",
-      "fear_greed_index": 7,
-      "vix": 23.26
+      "fear_greed_index": 5,
+      "vix": 21.83
     },
     "onchain": {
       "signal": "NEUTRAL",
