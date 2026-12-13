@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-12T06:35:11.291093+00:00",
+    "generated_at": "2026-12-13T05:15:23.479377+00:00",
     "mode": "cycle",
     "symbol": "BTC/USDT",
-    "git_sha": "ac66f1d",
+    "git_sha": "473dbc5",
     "schema": "agentra.dashboard.v1"
   },
   "data": {
